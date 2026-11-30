@@ -1,0 +1,33 @@
+{
+    "architecture": "EfficientNetB0",
+    "batch_size": 8,
+    "initial_epochs": 5,
+    "fine_tune_epochs": 7,
+    "unfreeze_layers": 40,
+    "label_smoothing": 0.0,
+    "best_validation_accuracy": 0.9130434989929199,
+    "last_epoch_train_accuracy": 0.96607905626297,
+    "last_epoch_validation_accuracy": 0.8913043737411499,
+    "last_epoch_train_loss": 0.08847305178642273,
+    "last_epoch_validation_loss": 0.309537798166275,
+    "last_epoch_validation_top_3_accuracy": 1.0,
+    "train_loss": 0.10330653935670853,
+    "train_accuracy": 0.9596688151359558,
+    "train_top_3_accuracy": 0.9997329115867615,
+    "validation_loss": 0.23391319811344147,
+    "validation_accuracy": 0.9130434989929199,
+    "validation_top_3_accuracy": 1.0,
+    "test_loss": 0.26698797941207886,
+    "test_accuracy": 0.8666666746139526,
+    "test_top_3_accuracy": 1.0,
+    "test_source": "split-from-validation",
+    "test_split_ratio": 0.5,
+    "class_weights": {
+        "0": 0.849,
+        "1": 1.0348,
+        "2": 0.8136,
+        "3": 1.9319,
+        "4": 0.9217,
+        "5": 0.9765
+    }
+}

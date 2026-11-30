@@ -1,0 +1,35 @@
+# Secrets
+backend/.env
+frontend/.env
+ai-model/.env
+
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Logs
+*.log
+frontend/frontend-dev.log
+frontend/frontend-dev.err.log
+ai-model/logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local caches
+frontend/.npm-cache/
+ai-model/.keras-cache/
+
+# IDE / local machine
+.vs/
+
+# Uploaded files
+backend/uploads/
+
+# Large local model file
+ai-model/nail disease.h5

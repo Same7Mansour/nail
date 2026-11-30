@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+pillow
+opencv-python
+tensorflow>=2.20.0
+google-genai>=1.20.0
+
+# TensorFlow 2.20+ provides Python 3.13 wheels on Windows CPU builds.
